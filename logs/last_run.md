@@ -1,14 +1,14 @@
-### Daily Collect & Classify — 2026-12-08 05:35 UTC
+### Daily Collect & Classify — 2026-12-09 02:16 UTC
 
 | 항목 | 값 |
 |---|---|
-| 신규 저장 | 98건 |
-| ㄴ Student Housing | 18건 |
-| ㄴ Player | 6건 |
-| ㄴ RSS | 74건 |
-| 분류 성공/실패 | 98 / 0 |
-| 분류 토큰 (input/output/cache_write/cache_read) | 265341 / 31121 / 0 / 0 |
-| geo 성공/실패 | 98 / 실패 0 |
-| geo 토큰 (input/output/cache_write/cache_read) | 88023 / 5733 / 0 / 0 |
-| archive_index 총건수 | 13904건 |
-| 원장 최신 published_at | 2026-12-08 |
+| 신규 저장 | 100건 |
+| ㄴ Student Housing | 29건 |
+| ㄴ Player | 3건 |
+| ㄴ RSS | 68건 |
+| 분류 성공/실패 | 100 / 0 |
+| 분류 토큰 (input/output/cache_write/cache_read) | 270200 / 31835 / 0 / 0 |
+| geo 성공/실패 | 100 / 실패 0 |
+| geo 토큰 (input/output/cache_write/cache_read) | 89204 / 5380 / 0 / 0 |
+| archive_index 총건수 | 14004건 |
+| 원장 최신 published_at | 2026-12-09 |
